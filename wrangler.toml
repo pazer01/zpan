@@ -88,9 +88,6 @@ enabled = true
 enabled = true
 head_sampling_rate = 0.1
 
-[triggers]
-crons = []
-
 # Branch Previews share staging data; they never bind production resources.
 [previews]
 
